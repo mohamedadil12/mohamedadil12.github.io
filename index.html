@@ -15,12 +15,14 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#EFEBE3">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png?v=2" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Mohamed Adil","jobTitle":"Senior SEO Specialist","url":"https://mohamedadil12.github.io/","email":"mailto:adbuay@gmail.com","sameAs":["https://www.linkedin.com/in/mohamed-adil-8a32aa198/"],"address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"knowsAbout":["Technical SEO","Local SEO","Generative Engine Optimization","Content Strategy","WordPress"]}
+{"@context": "https://schema.org", "@type": "Person", "name": "Mohamed Adil", "jobTitle": "Senior SEO and GEO Specialist", "url": "https://mohamedadil12.github.io/", "email": "mailto:mohdadil9967@gmail.com", "sameAs": ["https://www.linkedin.com/in/mohamed-adil-8a32aa198/"], "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"}, "knowsAbout": ["Search Engine Optimization", "Technical SEO", "Local SEO", "Generative Engine Optimization (GEO)", "Answer Engine Optimization (AEO)", "Google AI Overviews", "Content Strategy", "Schema Markup", "WordPress", "n8n automation"], "worksFor": {"@type": "Organization", "name": "Autograph Realtors", "url": "https://autographrealtors.com/"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Mumbai"}, "telephone": "+971521436602"}
 </script>
 <style>
 :root{
@@ -62,7 +64,8 @@ header.top a:hover::after{transform:scaleX(1);transform-origin:left}
 .line:nth-child(2) span{transition-delay:.12s}
 .name em{font-style:italic;color:var(--red)}
 .name .r{display:flex;justify-content:space-between;align-items:flex-end}
-.name small{font-family:var(--sans);font-size:clamp(13px,1.2vw,16px);letter-spacing:0;line-height:1.4;max-width:300px;color:var(--soft);padding-bottom:2.2vw;text-align:right}
+.name{position:relative}.nm{font:inherit;letter-spacing:inherit;line-height:inherit;margin:0}
+.name .scrl{position:absolute;right:0;top:3.2vw;font-family:var(--sans);font-size:clamp(13px,1.2vw,16px);letter-spacing:0;line-height:1.4;max-width:300px;color:var(--soft);text-align:right}
 
 /* intro */
 .intro{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;padding-top:120px;padding-bottom:140px}
@@ -371,6 +374,8 @@ header.top a:hover::after{transform:scaleX(1);transform-origin:left}
 @media(max-width:860px){.cmp .row{grid-template-columns:1fr auto;gap:10px}.cmp .trk{grid-column:1/-1;grid-row:2;height:40px}}
 .frame img{color:transparent}
 
+section[id],.proj,.wf{scroll-margin-top:70px}
+.proj{scroll-margin-top:70px}
 /* services */
 .svc{padding-top:120px;padding-bottom:40px}
 .sv{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
@@ -408,7 +413,7 @@ header.top a:hover::after{transform:scaleX(1);transform-origin:left}
 @media(max-width:860px){
   header.top nav{display:none}
   .hero-meta{grid-template-columns:1fr;gap:18px}.hero-meta>*{grid-column:auto!important;text-align:left!important}.hero-meta .c p{margin:0}
-  .name .r{display:block}.name small{display:none}
+  .name .r{display:block}.name .scrl{display:none}
   .intro,.sec-head,.row,.job,.audit,.c-links,.grp{grid-template-columns:1fr}
   .intro>*,.sec-head>*,.grp>*,.row>*,.job>*,.audit>*,.c-links>*{grid-column:auto!important}
   .sec-head .count{text-align:left}
@@ -441,15 +446,16 @@ header.top a:hover::after{transform:scaleX(1);transform-origin:left}
     <div class="b"><p style="text-transform:none;letter-spacing:0;font-family:var(--sans)">Technical SEO, local SEO and GEO. 5+ years of results, based in Dubai.</p></div>
     <div class="c">Dubai, UAE<br>Est. SEO career 2022<br><a href="cv.pdf" class="cvlink" download>Download CV ↓</a></div>
   </div>
-  <h1 class="name">
-    <span class="line"><span>Mohamed <em>Adil</em>,</span></span>
-    <span class="line r"><span>SEO and GEO.</span><small>Scroll to see how I get brands found on Google and in AI answers ↓</small></span>
-  </h1>
+  <div class="name">
+    <h1 class="nm"><span class="line"><span>Mohamed <em>Adil</em>,</span></span>
+    <span class="line r"><span>SEO and GEO Specialist</span></span></h1>
+    <p class="scrl">Scroll to see how I get brands found on Google and in AI answers ↓</p>
+  </div>
 </section>
 
 <section class="intro pad">
   <div class="mono">(01) Intro</div>
-  <p class="big" id="reveal-text">I'm a Senior SEO and GEO Specialist in Dubai. I've put 30+ real estate project pages on Google page 1, earned 25+ AI Overview placements, and bring in 5 to 8 organic leads a month for a Dubai brokerage. Technical SEO, content and GEO, done properly.</p>
+  <p class="big" id="reveal-text">I'm a Senior SEO and GEO Specialist in Dubai. I've put 30+ real estate project pages on Google page 1, earned 25+ AI Overview placements, and bring in 3 to 5 organic leads a month for a Dubai brokerage. Technical SEO, content and GEO, done properly.</p>
 </section>
 
 <section class="zoom" id="zoom">
@@ -743,7 +749,7 @@ header.top a:hover::after{transform:scaleX(1);transform-origin:left}
     <div class="mono">(09) Experience</div>
     <h2>Where I've <em>worked</em></h2>
   </div>
-  <div class="job rv"><div class="mono">Dec 2025 to now · Dubai</div><h4>Senior SEO Specialist, Autograph Realtors</h4><p>Own SEO for the brokerage site. Ranked 30+ project pages on Google page 1, won AI Overview placements and bring in 5 to 8 organic leads a month.</p></div>
+  <div class="job rv"><div class="mono">Dec 2025 to now · Dubai</div><h4>Senior SEO Specialist, Autograph Realtors</h4><p>Own SEO for the brokerage site. Ranked 30+ project pages on Google page 1, won AI Overview placements and bring in 3 to 5 organic leads a month.</p></div>
   <div class="job rv"><div class="mono">Jul 2026 to now · Dubai</div><h4>SEO Team Lead, Triallo</h4><p>Lead SEO and client meetings for the agency. PACC: 15 keywords on page 1 and 5 AI Overviews. Terra Mystika: 26 keywords on page 1.</p></div>
   <div class="job rv"><div class="mono">Oct 2024 to Dec 2025 · Dubai</div><h4>SEO Specialist, Roll Rent Car</h4><p>Ran the car rental website end to end: technical audits, location pages, SEO content, backlinks and GA4 reporting.</p></div>
   <div class="job rv"><div class="mono">Apr 2022 to Oct 2024 · Dubai-based agency</div><h4>SEO Executive, Prontosys</h4><p>Handled SEO for 12 to 16 client websites. Promoted from SEO Intern to SEO Executive within 5 months.</p></div>
@@ -814,12 +820,12 @@ header.top a:hover::after{transform:scaleX(1);transform-origin:left}
 <section class="contact pad" id="contact">
   <div>
     <div class="mono" style="margin-bottom:30px">(12) Contact</div>
-    <h2>Let's make<br>you <a href="mailto:adbuay@gmail.com"><em>rank.</em> ↗</a></h2>
+    <h2>Let's make<br>you <a href="mailto:mohdadil9967@gmail.com"><em>rank.</em> ↗</a></h2>
   </div>
   <div>
     <div class="c-links">
       <div class="mono">Get in touch</div>
-      <a href="mailto:adbuay@gmail.com">adbuay@gmail.com</a>
+      <a href="mailto:mohdadil9967@gmail.com">mohdadil9967@gmail.com</a>
       <a href="https://www.linkedin.com/in/mohamed-adil-8a32aa198/" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a href="https://wa.me/971521436602" target="_blank" rel="noopener">WhatsApp ↗</a>
       <a href="tel:+971521436602">+971 52 143 6602</a>
@@ -829,7 +835,7 @@ header.top a:hover::after{transform:scaleX(1);transform-origin:left}
   </div>
 </section>
 
-<div class="lb" id="lb"><button class="x" aria-label="Close">✕</button><button class="lp" aria-label="Previous">←</button><figure><img alt=""><p class="mono"></p></figure><button class="ln" aria-label="Next">→</button></div>
+<div class="lb" id="lb"><button class="x" aria-label="Close">✕</button><button class="lp" aria-label="Previous">←</button><figure><img alt="Enlarged screenshot"><p class="mono"></p></figure><button class="ln" aria-label="Next">→</button></div>
 <script>
 // rank chart
 (()=>{const D=[['23 Jun',58,5],['15 Jul',69,11],['30 Jul',110,13],['17 Aug',132,17],['30 Aug',155,22],['15 Sep',177,21],['30 Sep',183,27],['15 Oct',198,29],['31 Oct',226,31],['16 Nov',249,24],['30 Nov',277,23],['15 Dec',312,30]];
